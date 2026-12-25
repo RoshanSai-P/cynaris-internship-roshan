@@ -1,0 +1,4 @@
+venv/
+airbyte/
+__pycache__/
+.env
