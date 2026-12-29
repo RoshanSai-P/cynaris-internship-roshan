@@ -2,3 +2,6 @@ venv/
 airbyte/
 __pycache__/
 .env
+
+abctl*
+*.exe
